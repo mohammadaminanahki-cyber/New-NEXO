@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10131c">
+  <title>NEXO AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <aside class="sidebar" id="sidebar">
+      <div class="side-top">
+        <div class="brand">
+          <div class="logo">N</div>
+          <span>NEXO</span>
+        </div>
+
+        <button class="new-chat side-button" id="newChat">
+          <span>＋</span> گفتگوی جدید
+        </button>
+
+        <div class="history-title">گفتگوهای اخیر</div>
+        <div id="historyList" class="history-list"></div>
+      </div>
+
+      <div class="side-bottom">
+        <div class="profile">
+          <div class="profile-avatar">N</div>
+          <div>
+            <strong>NEXO AI</strong>
+            <small>دستیار هوشمند</small>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+
+      <header class="topbar">
+        <button class="icon-button" id="menuBtn" aria-label="منو">☰</button>
+        <div class="top-title">NEXO <span>AI</span></div>
+        <button class="icon-button" id="clearBtn" title="گفتگوی جدید">＋</button>
+      </header>
+
+      <section class="chat-area" id="chatArea">
+        <div class="welcome" id="welcome">
+          <div class="welcome-logo">N</div>
+          <h1>سلام، من <span>NEXO</span> هستم.</h1>
+          <p>امروز چطور می‌تونم کمکت کنم؟</p>
+
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="یک ایده خلاقانه برای ساخت اپلیکیشن بده">
+              <span>✦</span> ایده ساخت اپلیکیشن
+            </button>
+
+            <button class="suggestion" data-prompt="هوش مصنوعی را ساده توضیح بده">
+              <span>⌘</span> هوش مصنوعی چیست؟
+            </button>
+
+            <button class="suggestion" data-prompt="یک برنامه یادگیری برنامه نویسی برای مبتدی ها بنویس">
+              <span>⌨</span> یادگیری برنامه‌نویسی
+            </button>
+
+            <button class="suggestion" data-prompt="یک داستان کوتاه علمی تخیلی بنویس">
+              <span>◈</span> داستان کوتاه
+            </button>
+          </div>
+        </div>
+
+        <div id="messages" class="messages"></div>
+      </section>
+
+      <footer class="input-area">
+        <div class="input-box">
+          <textarea id="messageInput" placeholder="از NEXO بپرس..." rows="1"></textarea>
+          <button id="sendBtn" class="send-button" aria-label="ارسال">↑</button>
+        </div>
+        <p class="disclaimer">NEXO ممکن است اشتباه کند. پاسخ‌ها را بررسی کنید.</p>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+  </html>
